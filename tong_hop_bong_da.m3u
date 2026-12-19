@@ -1,60 +1,30 @@
 #EXTM3U
-#EXTINF:-1 group-title="⚽ Bóng bầu dục - GaVang" tvg-logo="https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png",⚽ Iowa Hawkeyes vs Tennessee Volunteers
-https://pzhgifbkllliv.vcdn.cloud/1797542620_hd/1797542620_hd@720p.m3u8
 #EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ODc3MDVjYWI0NDItMTMzMw/ZThmZDYxZGMxOGQtNjYwZQ.jpg",⚽ [Hiệp hội Bóng rổ Quốc gia] Charlotte Hornets vs Portland Trail Blazers (BLV BLV POCARI)
 https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.k8v4dh4.app/web/image/NzEwYjJiZjQxOTctM2NmOA/ZGJjMDQwOGFhZjEtOTBlOQ.webp",⚽ [Hiệp hội Bóng rổ Quốc gia] Atlanta Hawks vs Orlando Magic (BLV BLV TARZAAN)
 https://live05.wecile.app/live/56998120.m3u8
 #EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZTY1M2Y4MzAxZTItZGRhYw/NTA1MTQ5Y2RlOGMtMmQyYg.jpg",⚽ [Hiệp hội Bóng rổ Quốc gia] Dallas Mavericks vs Chicago Bulls (BLV BLV ROCKSTAR)
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/42a0e8ac227c34fb606e275178db2a62.png!w80",⚽ [Cúp bóng đá Pháp] Chateaubriant vs Stade Brestois 29
-https://live.hztx2020.com/live/14756893_8dc8c86b5f24f734f3d94498cad90686_autoChange.m3u8?auth_key=1797720348-0-0-0287a7d31d24db3e5f400ecddbc1f4ca
-#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/7abec8197855c562a3581fc277bae45e.png!w80",⚽ [Cúp bóng đá Pháp] Câu lạc bộ đua xe Pháp vs Le Havre
-https://live3.hztx2020.com/live/14756908_9a0f7a1eefd2914d2edeb83fa4489584_autoChange.m3u8?auth_key=1797720348-0-0-1b06e4b3b5db95a3a265977d7406c08f
-#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/622951cb622289cb656f2a1a05edcb13.png!w80",⚽ [Giải Bóng đá Vô địch Quốc gia Hà Lan] Fortuna Sittard vs Sparta Rotterdam
-https://live.hztx2020.com/live/13995644_a17c08d22a9ce70af2334d5d07414e1a_autoChange.m3u8?auth_key=1797720350-0-0-e77d923837c6001c1ad0c42ee8cb9c21
-#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/ff35a6067c000b629b84e648d8a2d2de.png!w80",⚽ [Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha] Alverca vs Gil Vicente
-https://live2.hztx2020.com/live/14103027_f2a48930434b08264a6ec7c8fd101fc3_autoChange.m3u8?auth_key=1797720350-0-0-50b1204aab243f1827316de4f8cbcda8
-#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png!w80",⚽ [Giải bóng đá Serie A Italia] A.S. Roma vs Juventus F.C.
+#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OWEyYWQ1NDcwZDAtNDRlMg/YTY4NDZhZTY5ZDEtMGJmOQ.jpg",⚽ [Hiệp hội Bóng rổ Quốc gia] Denver Nuggets vs Los Angeles Lakers (BLV BLV 247)
+https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/181ee8709b75f543a1cf4c943ae3304b.png!w80",⚽ [Giải Bóng đá Vô địch Quốc gia Hà Lan] Utrecht vs SC Heerenveen
+https://live.hztx2020.com/live/13995646_5bd7264906fc2303b919eadbc0daa3db_autoChange.m3u8?auth_key=1797731739-0-0-a581f4d4472f4b6b8d468575751a175e
+#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png!w80",⚽ [Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha] Arouca vs Casa Pia AC
+https://live.hztx2020.com/live/14103025_2f400fa3910cdc286cddf8a6b195d018_autoChange.m3u8?auth_key=1797732000-0-0-e1446222e6ac22112d2ccc1211f532f5
+#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/b060f70150fe2b52fba8aa026a930c4e.png!w80",⚽ [Cúp Colombia] CLB Once Caldas vs CLB America de Cali
 https
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/ac-milan.png",⚽ AC Milan vs Como
-https://pzhgifbkllliv.vcdn.cloud/1797541869_hd/1797541869_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/osasuna.png",⚽ Osasuna vs Villarreal
-https://pzhgifbkllliv.vcdn.cloud/1797541888_hd/1797541888_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/liverpool.png",⚽ Liverpool vs Tottenham Hotspur
-https://pzhgifbkllliv.vcdn.cloud/1797541914_hd/1797541914_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/rb-leipzig.png",⚽ RB Leipzig vs Borussia Dortmund
-https://pzhgifbkllliv.vcdn.cloud/1797541931_hd/1797541931_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/alverca.png",⚽ Alverca vs Gil Vicente
-https://pzhgifbkllliv.vcdn.cloud/1797541953_hd/1797541953_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OGNhNTc0OTZhNTQtNDE3NA/MzUzMTg2NTM3NTctYWRlMw.jpg",⚽ [Giải bóng đá Ngoại hạng Anh] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV BLV REVIVE)
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/fc-barcelona.png",⚽ Barcelona vs Real Sociedad
+https://pzhgifbkllliv.vcdn.cloud/1797541997_hd/1797541997_hd@720p.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/fc-arouca.png",⚽ FC Arouca vs Casa Pia AC
+https://pzhgifbkllliv.vcdn.cloud/1797542021_hd/1797542021_hd@720p.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OGNhNTc0OTZhNTQtNDE3NA/MzUzMTg2NTM3NTctYWRlMw.jpg",⚽ [Giải Bóng đá Vô địch Quốc gia Tây Ban Nha ] FC Barcelona vs Real Sociedad (BLV BLV REVIVE)
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZjcxOTk5ODBiNzgtZmUzOA/MTQxZjc0NjY0MGMtNjc2Yw.jpg",⚽ [Giải bóng đá Ngoại hạng Anh] Liverpool vs Câu lạc bộ Tottenham Hotspur (BLV BLV C2)
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZjcxOTk5ODBiNzgtZmUzOA/MTQxZjc0NjY0MGMtNjc2Yw.jpg",⚽ [Giải Bóng đá Vô địch Quốc gia Tây Ban Nha ] FC Barcelona vs Real Sociedad (BLV BLV C2)
 https://live05.wecile.app/live/08552895.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/MjAwMmI0MDJhMWUtZjFiNQ/ZDJlMGJhMWRjMGEtYjI2NQ.jpg",⚽ [Giải bóng đá Serie A Italia] AC Milan vs Calcio Como (BLV BLV SPRITE)
-https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/YzY1MjJmZGJiYzItOGQ5Ng/NTExNDA1NDA2NGEtMzE0Yg.png",⚽ [Giải bóng đá vô địch quốc gia Đức] RB Leipzig vs Borussia Dortmund (BLV BLV HỔ VẰN)
-https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/NWUwNzcyMzRjMDUtZDg2NA/YTZhMzUyYjZkMzAtOGNkZg.jpg",⚽ [Giải Bóng đá Vô địch Quốc gia Tây Ban Nha ] Osasuna vs Câu lạc bộ bóng đá Villarreal (BLV BLV 7UP)
-https://live05.wecile.app/live/78905744.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZjJlODQzOTVmNjYtM2QzNw/NmRiMTZhNTJlNjYtOGM2ZQ.jpg",⚽ [Cúp bóng đá Pháp] Chateaubriant vs Stade Brestois 29 (BLV BLV FANTA)
-https://live05.wecile.app/live/16226575.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZDQzOWUyYmNkNWItM2JkZg/ODgyMjBjMDgzMGEtYzEzZg.jpg",⚽ [Cúp bóng đá Pháp] Câu lạc bộ đua xe Pháp vs Le Havre (BLV BLV SAMURAI)
-https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/YTMxY2ZmY2JhYzAtZjFjZQ/NTA1ZDM4ZTc3M2EtYWFiYQ.jpg",⚽ [Giải bóng đá Hạng nhì Tây Ban Nha] Burgos CF vs CLB Girona (BLV BLV RỒNG ĐỎ)
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZmI0ZTYxOTk1ZmUtMGExMA/M2EwM2Q0ZjJjY2EtZTZmNQ.png",⚽ [Giải Bóng đá Vô địch Quốc gia Hà Lan] Fortuna Sittard vs Sparta Rotterdam (BLV BLV AQUA)
-https://live05.wecile.app/live/18812304.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/Mjk2OGQ3OGU0ZDktYTE1OQ/OTcxNDQ0MjdhMmItNzllNQ.jpg",⚽ [Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha] Alverca vs Gil Vicente (BLV BLV STING)
-https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OGZhNGQ0MzRjZWEtOWUyYg/ZjY1YTRiMmY3NDMtZDI3NA.jpg",⚽ [Giải bóng đá Hạng hai Đức] VfL Bochum vs CLB Magdeburg (BLV BLV BÍ ĐAO)
-https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/YzlhMTQzNGM2MGUtOTQwYw/NmFmYTczOTNjZGEtZTFkMQ.jpg",⚽ [Giải Bóng đá Vô địch Quốc gia Hà Lan] Utrecht vs SC Heerenveen (BLV BLV KHÔNG ĐỘ)
 https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/MzkwNDEyYWVjOTEtZGM4Nw/MzllNDQ3M2FhMDUtMDc5Mg.jpg",⚽ [Cúp bóng đá Pháp] St Pierre Milizac vs Paris Saint-Germain (BLV BLV WARRIOR)
-https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OWEyYWQ1NDcwZDAtNDRlMg/YTY4NDZhZTY5ZDEtMGJmOQ.jpg",⚽ [Giải bóng đá Hạng nhì Argentina] Deportivo Madryn vs Colon Santa FE (BLV BLV 247)
-https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZmI0ZTYxOTk1ZmUtMGExMA/M2EwM2Q0ZjJjY2EtZTZmNQ.png",⚽ [Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha] Arouca vs Casa Pia AC (BLV BLV AQUA)
+https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZDRhYWQ5ZGYwOWMtYmZkZQ/NWYzNTU0OTNlYmQtZjFiYw.jpg",⚽ [Cúp Thách thức Vô địch Argentina] River Plate vs Belgrano (BLV BLV PEPSI)
 https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.k8v4dh4.app/web/image/YjI0OWZmOWNkZTktNmUwOA/OWVkYzFiMmJmNmYtZDkxYw.jpg",⚽ [Cúp Colombia] CLB Once Caldas vs CLB America de Cali (BLV BLV TEPPY)
@@ -63,24 +33,40 @@ https://live05.wecile.app/live/33860426.m3u8
 https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/NWJlYjRhNTYyZmYtZTM3MQ/ZjY3N2M5NzhkZDMtMWQyMw.jpg",⚽ [Giải bóng đá nữ Úc] Wellington Phoenix Women vs Brisbane Roar Nữ (BLV BLV GIÀ LÀNG)
 https://live05.wecile.app/live/14830711.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/MjAwMmI0MDJhMWUtZjFiNQ/ZDJlMGJhMWRjMGEtYjI2NQ.jpg",⚽ [Giải bóng đá Liga 1 Indonesia] Bhayangkara Solo vs Pusamania Borneo FC (BLV BLV SPRITE)
+https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OGZhNGQ0MzRjZWEtOWUyYg/ZjY1YTRiMmY3NDMtZDI3NA.jpg",⚽ [Giải Ngoại hạng Thổ Nhĩ Kỳ] Genclerbirligi vs CLB Corum Belediyespor (BLV BLV BÍ ĐAO)
+https://live05.wecile.app/live/99121525.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/NWUwNzcyMzRjMDUtZDg2NA/YTZhMzUyYjZkMzAtOGNkZg.jpg",⚽ [Giải vô địch quốc gia Việt Nam] Đồng Nai vs Sông Lam Nghệ An (BLV BLV 7UP)
+https://live05.wecile.app/live/78905744.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZDQzOWUyYmNkNWItM2JkZg/ODgyMjBjMDgzMGEtYzEzZg.jpg",⚽ [Giải Bóng đá Vô địch Quốc gia Hà Lan] CLB NEC Nijmegen vs Den Haag (BLV BLV SAMURAI)
+https://live05.wecile.app/live/07808742.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/YzY1MjJmZGJiYzItOGQ5Ng/NTExNDA1NDA2NGEtMzE0Yg.png",⚽ [Giải bóng đá Serie A Italia] ACF Fiorentina vs Bologna F.C. 1909 (BLV BLV HỔ VẰN)
+https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.k8v4dh4.app/web/image/YzY0ZjM0YTFiNWEtZDMxZA/ZWVlMGJjMjc4ZTItM2EwMQ.jpg",⚽ [Giải Ngoại hạng Scotland] CLB Aberdeen vs Celtic (BLV BLV REDBULL)
 https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/YTMxY2ZmY2JhYzAtZjFjZQ/NTA1ZDM4ZTc3M2EtYWFiYQ.jpg",⚽ [Giải bóng đá Hạng hai Đức] Hannover 96 vs CLB Kaiserslautern (BLV BLV RỒNG ĐỎ)
+https://live05.wecile.app/live/88508431.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/Mjk2OGQ3OGU0ZDktYTE1OQ/OTcxNDQ0MjdhMmItNzllNQ.jpg",⚽ [Giải Ngoại hạng Thổ Nhĩ Kỳ] CLB Samsunspor vs Gaziantep Buyuksehir Belediyesi (BLV BLV STING)
+https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/MzkwNDEyYWVjOTEtZGM4Nw/MzllNDQ3M2FhMDUtMDc5Mg.jpg",⚽ [Giải Bóng đá Vô địch Quốc gia Hà Lan] Cambuur vs Groningen (BLV BLV WARRIOR)
+https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZjJlODQzOTVmNjYtM2QzNw/NmRiMTZhNTJlNjYtOGM2ZQ.jpg",⚽ [Giải bóng đá Serie A Italia] Torino F.C. vs CLB Cagliari (BLV BLV FANTA)
+https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZmNmM2FmOGQwNmQtOWI2MQ/ZmU2Y2FjNGFiYTAtNDc2NA.jpg",⚽ [Giải vô địch quốc gia Việt Nam] Bac Ninh vs Đông Á Thanh Hóa (BLV BLV MONSTER)
 https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small",⚽ AC Milan vs Como lúc 00:00 ngày 20/12/2026
-https://live3979.zundrixmediapipeline.com/live/channel19.flv
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small",⚽ RB Leipzig vs Dortmund lúc 00:30 ngày 20/12/2026
-https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=eb17a63a7d4929f414c21ce3163cb2b0&wsABSTime=1797749180
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small",⚽ Liverpool vs Tottenham lúc 00:30 ngày 20/12/2026
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797705986-0-0-a3840e2968fb6cd32d9b20d815ad421d
 #EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small",⚽ Barcelona vs Real Sociedad lúc 03:00 ngày 20/12/2026
 https://live3979.zundrixmediapipeline.com/live/channel1.flv
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hx9q0j6l/image/small",⚽ Grasshopper vs Luzern lúc 00:00 ngày 20/12/2026
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small",⚽ FC Utrecht vs SC Heerenveen lúc 03:00 ngày 20/12/2026
 https://live3979.zundrixmediapipeline.com/live/channel22.flv
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hx9q0j6l/image/small",⚽ Lausanne Sports vs St. Gallen lúc 00:00 ngày 20/12/2026
-https://live3979.zundrixmediapipeline.com/live/channel14.flv
-#EXTINF:-1 group-title="⚽ Thể thao điện tử - GaVang" tvg-logo="https://liquipedia.net/commons/images/thumb/b/bc/We_Love_Gaming_2021_allmode.png/600px-We_Love_Gaming_2021_allmode.png",⚽ WLG vs TP
-https://pzhgifbkllliv.vcdn.cloud/1797542402_hd/1797542402_hd@720p.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small",⚽ FC Arouca vs Casa Pia AC lúc 03:30 ngày 20/12/2026
+https://live3979.zundrixmediapipeline.com/live/channel23.flv
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghonr6odg/image/small",⚽ Deportivo Madryn vs C.A Colon lúc 03:30 ngày 20/12/2026
+https://live1.quickscoreboardz.com/live/channel39.flv?wsSecret=0ee33f6bd4b7bde6a7174ccbeb440f8b&wsABSTime=1797760840
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeh4k0r510/image/small",⚽ Old Road FC vs Green City lúc 04:00 ngày 20/12/2026
+https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=40298f81ec6477bb053abb1c0f32c156&wsABSTime=1797760843
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whgydryox/image/small",⚽ River Plate vs Belgrano lúc 05:30 ngày 20/12/2026
+https://live3979.zundrixmediapipeline.com/live/channel28.flv
 #EXTINF:-1 group-title="📺 Campuchia" tvg-logo="https://1.bp.blogspot.com/-eaJhNFbzINk/XlhGheWJpgI/AAAAAAAAJ8M/k3fnwM6DPfso2q3pF8yzQWvg8ZScKF2dQCLcBGAsYHQ/s1600/HMHD.png",📺 Ramsey HangMeas Melody UHD
 http://abclive.malisresidences.com:1935/hmmel/_definst_/smil:hmmel.smil/playlist.m3u8
 #EXTINF:-1 group-title="📺 Fifa world cup 2026" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260613/2026061323/TsjjtHjSSt-Logo-BLCX_3_11zon.webp",📺 Bình Luận Cảm xúc
@@ -847,283 +833,455 @@ https://sgclient.duckdns.org/source/tv360.m3u8?id=49
 https://sgclient.duckdns.org/source/tv360.m3u8?id=80
 #EXTINF:-1 group-title="📺 Địa phương" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823593760/3a9a9e608e8d_640_360.png",📺 ĐTV HD - Báo Điện Biên Phủ
 https://sgclient.duckdns.org/source/tv360.m3u8?id=52
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 01 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/LwMz7duC/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 02 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/c8vL9b5u/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 03 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/9f5li6nF/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 04 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/u0xraSA7/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 05 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/ZZ9eheTS/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 06 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/voq3OfTX/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 07 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/jlekXFpm/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 08 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/43GVyYQs/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 09 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/Ako32ogg/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 10 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/qMuE6Yej/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cảnh Sát Trưởng Labrador (Phần 1)" tvg-logo="https://phimimg.com/upload/vod/20260527-1/0a48bf2e823dee9cf02e9346007cb3f5.jpg",🎬 Cảnh Sát Trưởng Labrador (Phần 1) - Tập 11 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260526/0Z9miFde/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 01 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/l6QCYP2k/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 02 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/Wlk2f0Nq/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 03 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/ohRSk1PZ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 04 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/gqIEJ9gz/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 05 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/o19OG943/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 06 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/4x6USXBE/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 07 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/qoBlTB6j/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2)" tvg-logo="https://phimimg.com/uploads/movies/20260917/cau-be-mat-tich-chuyen-nam-85-phan-2-poster.webp",🎬 Cậu Bé Mất Tích: Chuyện Năm 85 (Phần 2) - Tập 08 (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260917/QHkZu5Q6/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Phi Vụ Nghìn Cân" tvg-logo="https://phimimg.com/upload/vod/20250420-1/7db950599256bf4dc80233da04d24a6b.jpg",🎬 Phi Vụ Nghìn Cân - Full (Lồng Tiếng)
-https://a.kvp1202.com/20261127/b439KagN/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Shin - Cậu Bé Bút Chì 17: Gầm! Vương Quốc Hoang Dã Kasukabe" tvg-logo="https://phimimg.com/uploads/movies/20260818/shin-cau-be-but-chi-17-gam-vuong-quoc-hoang-da-kasukabe-poster.webp",🎬 Shin - Cậu Bé Bút Chì 17: Gầm! Vương Quốc Hoang Dã Kasukabe - Full (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260817/zqKMSnzU/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 01 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/ugj0GZjf/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 02 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/c1GR9Zsa/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 03 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/VpbbdC3R/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 04 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/erRrMv2R/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 05 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/Hzcwhkcd/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 06 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/sXBx4bqb/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 07 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/3QmJe6am/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 08 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/95SFCR97/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 09 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/5buitfuk/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 10 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/YWeegces/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 11 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/WBX2IIyi/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 12 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/EF1WtjX3/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 13 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/zLYPMbqU/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 14 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/Q6iMxqVH/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 15 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/JcTmL833/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 16 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/RcMvUDJC/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 17 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/Z0LAMZci/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 18 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/ITHgvqmI/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 19 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/0mnuc0dc/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 20 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/udDUJzpe/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 21 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/XzTXe73o/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 22 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/CNwWlY0k/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 23 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/4ZMT9ewP/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 24 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/BDG24UI7/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 25 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/Vea3Ontx/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 26 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/SFJKSttn/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 27 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/4KL2pItc/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 28 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/i29WWPkX/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 29 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/39mr3Q4d/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 30 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/d89688BO/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 31 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/BB9WW1mv/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 32 (Thuyết Minh)
-https://v7.kkphimplayer261206.com/20260420/szKPOD9W/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 33 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/iFbDIxez/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 34 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/0CR4spJV/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 35 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/oCcIVwXu/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 36 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/URmVV9CW/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 37 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/8HANJsSq/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 38 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/pqnBIDHJ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 39 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/refEbGlP/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 40 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/OLH48i0L/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 41 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/sfMxmvRi/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 42 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/EY3yzhoY/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 43 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/pSOOIWa4/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 44 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/9Wr6ML5k/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 45 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/ieYlBEGj/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 46 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/W09paOdS/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 47 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/Drgngkrr/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 48 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/btrQ9G0L/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 49 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/FaEKbECT/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 50 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/azTDwnal/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 51 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/YKAW1xIm/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 52 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/E9KtNapm/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 53 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/myXplTjT/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 54 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/1vofssey/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 55 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/d5qQMv8W/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 56 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/beJavQLJ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 57 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/U3RNV5fT/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 58 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/h7qE7W1r/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 59 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/oheSCSfR/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 60 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/TqOAWdlW/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 61 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/CZYIYdB0/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 62 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/aH16OBPf/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 63 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/QhJEe7Ye/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 64 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/yBhVDxoK/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 65 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/EUFKJ7je/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 66 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/2eC4oV6u/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 67 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/3BAjfnT7/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 68 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/GR5oQxzY/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 69 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/FDQaOPrh/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 70 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/lbfcPzwr/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 71 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/RogYLwBj/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 72 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/dtYLX9xR/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 73 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/yGrC29DT/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 74 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/msDf4yDa/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 75 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/LFnRz3uP/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 76 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/rH7hOhsU/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 77 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/CXh7kVCR/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 78 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/dOgPFizs/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 79 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/WnDydGME/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 80 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/IaLMYedw/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 81 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/0ElVcn09/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 82 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/cKZBNS5h/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 83 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/fFc0tKDw/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 84 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/dlKtY2jZ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 85 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/47eLqaDR/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 86 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/pbkF3fyQ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 87 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/xhTMi4kQ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 88 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/MwXuRvll/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 89 (Thuyết Minh)
-https://s5.phim1280.tv/20250519/sN5H2Ngt/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 90 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250525/ku8sPrxf/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 91 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250602/v5GiwBe7/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 92 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/3GHDlNTg/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 93 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250616/0tia1b8V/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 94 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250625/7N8UNab0/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 95 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250630/AnG7mJ0v/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 96 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250707/sqImxdGu/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 97 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250713/UPHk8bQ3/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 98 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250720/hCp01J7I/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 99 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250728/JDMDrCUK/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 100 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250805/NhzNJMxZ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 101 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250811/LDdHp44I/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 102 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250819/BpMIlM4R/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 103 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250825/MNQ88Oi0/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 104 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250901/skyfgLtw/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 105 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250907/OYHlv9oY/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 106 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250915/tv79j46j/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tiên Nghịch" tvg-logo="https://phimimg.com/uploads/movies/20260720/tien-nghich-poster.webp",🎬 Tiên Nghịch - Tập 107 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250922/7F81IsvL/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 01 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250802/VvPno9Px/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 02 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250802/2wG82Xr8/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 03 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250802/RTLQgyTg/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 04 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250802/i9LWp3Ab/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 05 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250802/Wwoe81Wa/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 06 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250809/UXwNSvyi/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 07 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250815/DBcuOMlE/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 08 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250822/JUlPwpNO/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 09 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250829/jHup8g48/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 10 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250905/UXDfsbYK/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 11 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250913/zC3dXtiE/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Đế Linh Yêu Mặc Thuỷ Linh Lung" tvg-logo="https://phimimg.com/upload/vod/20250802-1/30f12e6c13f801fd2146913879f4409b.jpg",🎬 Đế Linh Yêu Mặc Thuỷ Linh Lung - Tập 12 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250920/DDsPT1kW/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Tuyệt Đại Song Kiêu" tvg-logo="https://phimimg.com/upload/vod/20250523-1/129cf9f55c0a7ecd6ca6b67e9e1a5ce7.jpg",🎬 Tuyệt Đại Song Kiêu - Full (Lồng Tiếng)
+https://s2.phim1280.tv/20231125/v6rqmQUI/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 01 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/QOKm1YKS/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 02 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/XErQa7ag/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 03 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ZwQLxilE/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 04 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/AkeGxtOD/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 05 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/x0En3xud/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 06 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/R3gP0uw3/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 07 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/XC4e8I7C/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 08 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/d5NHOHgP/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 09 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/wLoNjhgm/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 10 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/cQviuJ2l/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 11 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Z7UJdp1C/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 12 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ACKrdVX1/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 13 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Va9G4hVE/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 14 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/adgFNI5g/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 15 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/avNhIwPF/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 16 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Ti3q6obU/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 17 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/xjeAqmhd/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 18 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/gzwAZV9L/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 19 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/AGGsleUL/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 20 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/WBixFGhq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 21 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/RKdEW6Ww/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 22 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/B3pxfMfV/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 23 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Lt6QRuEn/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 24 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/3Rka6xOJ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 25 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/XQLf0Jn5/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 26 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/GDOhrHCU/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 27 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Zpl0VzUl/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 28 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/m05MsSvL/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 29 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/XpSdhzol/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 30 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/POHKll8f/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 31 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ePc10vi7/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 32 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/0w9B6FyH/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 33 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/9PrxHSAg/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 34 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/aeKHJer7/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 35 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/di36gDrx/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 36 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/IWh9ZhHE/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 37 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/A9sY2yIL/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 38 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Wx1Wr9WR/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 39 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/BdilxYNr/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 40 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/9VOwUgXp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 41 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ABtnL1SO/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 42 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/z2pF2IjP/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 43 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/xeLvQAX4/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 44 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/tj3IGpNE/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 45 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ObgowK3A/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 46 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/jlUqgVGq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 47 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/AZrifmDi/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 48 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/1N9ZOn6E/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 49 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/lW3FytAZ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 50 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/5Eh7toDO/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 51 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ay56zLc9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 52 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/iUTTqAZt/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 53 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/V6VE3bNw/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 54 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/rppUic36/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 55 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/komw0s3b/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 56 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/6FfmSGNc/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 57 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/H0LopthF/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 58 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/zpaKEzW7/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 59 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/V1UyPjGy/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 60 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/IjhhsKOg/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 61 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/6Mm638nR/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 62 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/0V9zIKJt/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 63 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/NQWbfRVy/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 64 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/sk3RcQJj/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 65 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/6YIIHQ2L/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 66 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/0qtCngdy/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 67 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/DsraIj1E/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 68 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/LmfC8HRq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 69 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/i9LHytpM/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 70 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/PriQoaSC/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 71 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/3gESHoIW/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 72 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/kpIpmtOD/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 73 (Lồng Tiếng)
+https://s5.phim1280.tv/20241124/lFmFpMhT/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 74 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/BrMBkqRA/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 75 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/5mc8kjir/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 76 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/xVjMqVLi/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 77 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/DAVoOqgK/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 78 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/1xfy0Ptk/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 79 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/g4ycCkA9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 80 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/XHRTlyAv/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 81 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/LAMYeSru/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 82 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/QbOcbfGG/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 83 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/QkJRNgyg/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 84 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/5cK8Qf4o/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 85 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Mmqz9ro9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 86 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/D6TshtOH/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 87 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Fyg45OQh/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 88 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/LdIblToY/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 89 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/YSELUiUI/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 90 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/sOpoc1CK/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 91 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/aCaQuNkA/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 92 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/zDDu83Eq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 93 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/LFN7848q/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 94 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/nasfRtHa/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 95 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/qEh4nkOH/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 96 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/YcIYFDuj/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 97 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/IWCvTxcM/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 98 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/bhyYFdsL/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 99 (Lồng Tiếng)
+https://s5.phim1280.tv/20241124/3mzmlswp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 100 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/6JQZBBsc/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 101 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/IB32A67i/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 102 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/gkDDqCHX/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 103 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/4RFCgEMF/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 104 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/gmuEZPvr/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 105 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/lSKcpH86/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 106 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/yu9ujdEp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 107 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/amq7aWH2/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 108 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/zZmskLAK/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 109 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/e3usrB3A/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 110 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/qnqIyMVf/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 111 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/wvNmR1Fb/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 112 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/vopc9nB3/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 113 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/oesOolaD/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 114 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/yi6ZgRs3/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 115 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Qtdxt8hV/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 116 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/2d7jXDGk/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 117 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/IlclgT4c/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 118 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Vu9V0Nw4/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 119 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/CyDoHvm2/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 120 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/rRAoDmru/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 121 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/jKBOsOXw/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 122 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Ae0Kb5qs/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 123 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/nHaf1NsA/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 124 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/us2sx4kV/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 125 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/R160RLbi/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 126 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/DE7wOx1j/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 127 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/1s3X0eXG/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 128 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/T4LSiVyS/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 129 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/2d427aQk/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 130 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/BvIqaLet/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 131 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/nnTxtS52/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 132 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Kluvr0wq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 133 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/PfdqBikt/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 134 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/JphXXZU5/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 135 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/FA4r6myX/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 136 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/mBli5ynu/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 137 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/yGFTaqdq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 138 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/SW6TVvoo/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 139 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/AVprRivT/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 140 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/QnO9XpR3/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 141 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/OCpYsvMC/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 142 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/8S7OEU9M/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 143 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/2rMeixtc/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 144 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/6R5tjyXp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 145 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/nG7ubxXR/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 146 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/RwUERFJq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 147 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/uvhWiXjS/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 148 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/vQ8EqPUt/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 149 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Ziub5TsE/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 150 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/OKck0lGx/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 151 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/HKLpyK5P/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 152 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/rTrP3Gf9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 153 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/rKohhCy0/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 154 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/iPZjET9F/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 155 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/TJP4ZKN3/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 156 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/2B4ZoKDY/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 157 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ZzczoViN/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 158 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/xcdAuKYp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 159 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/H3xpJe9y/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 160 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/lJPzXQwD/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 161 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/TWB1vu2n/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 162 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/MGnIegmM/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 163 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/w1qUVWUA/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 164 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/CwOwzPGp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 165 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ZAhwckux/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 166 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/wsXh3xK2/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 167 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/xfxIYVjP/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 168 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/jBX2Na6E/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 169 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/3Mennn9r/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 170 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/fqxs79Cy/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 171 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/lL6UttIp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 172 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/3K8Dx8kJ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 173 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/DCWh4MEq/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 174 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/RddKKwQm/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 175 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/bKV1HlvJ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 176 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/6VHFvQvd/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 177 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/spnd9P3j/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 178 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/W0LvKXFI/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 179 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/QInKycdU/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 180 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/kJam2rcV/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 181 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/yEotC6eM/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 182 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/B3nV4PAD/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 183 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/i9fPRKRh/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 184 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/iY4V5BVl/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 185 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/b4yDkbBZ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 186 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/H66MmjS9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 187 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/wtmjeUnH/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 188 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Ubr3sY71/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 189 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/49jGQ6y5/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 190 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/CzwTi1Gc/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 191 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/mpVyr9nX/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 192 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/qyNyyXuS/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 193 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/HTKrVIih/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 194 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/3E4HCLmo/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 195 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/2xjbF5Y9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 196 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/SFBP1VNJ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 197 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/vmW26XVP/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 198 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/8MyBjEOp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 199 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/t1RELPwC/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 200 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/9EyMUl4H/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 201 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/CUqFclu9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 202 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/wrfxebLQ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 203 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/LCSW3GV7/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 204 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/W3Jv2Bjs/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 205 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/WIvk0ApW/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 206 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/xkSPnQdC/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 207 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/gYOcs1Ff/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 208 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/jH2GGJNC/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 209 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/yehsvjG6/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 210 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/Y3FiUr5N/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 211 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/eKdfb8U3/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 212 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/GTvhCla9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 213 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/gkHEGYtQ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 214 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ZzBSpdpZ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 215 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/7ORqJQhC/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 216 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/SCnsXUiR/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 217 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/JKCtXPcd/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 218 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/0GbG3LJB/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 219 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/ySPnWmFe/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 220 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/tdx701MW/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 221 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/JIkFWvby/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 222 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/J00ThcmQ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 223 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/TBOpCHZu/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Vua Trò Chơi" tvg-logo="https://phimimg.com/upload/vod/20241124-1/39cae382ef85b1fb744f95ecd2f898e7.jpg",🎬 Vua Trò Chơi - Tập 224 (Lồng Tiếng)
+https://s5.phim1280.tv/20241123/DOACE4sj/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Minions & Quái Vật" tvg-logo="https://phimimg.com/uploads/movies/20260811/minions-quai-vat-poster.webp",🎬 Minions & Quái Vật - Full (Thuyết Minh)
+https://v7.kkphimplayer261206.com/20260814/Rf9VE4Qp/index.m3u8
