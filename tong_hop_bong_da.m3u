@@ -1,42 +1,32 @@
 #EXTM3U
-#EXTINF:-1 group-title="⚽ Bóng rổ - ColaTV" tvg-logo="https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80",⚽ [Hiệp hội Bóng rổ Quốc gia] Los Angeles Clippers vs Golden State Warriors
+#EXTINF:-1 group-title="⚽ Bóng chuyền - GaVang" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Incheon_Heungkuk_Life_Pink_Spiders_logo.png/250px-Incheon_Heungkuk_Life_Pink_Spiders_logo.png?utm_source=it.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",⚽ Hungkuk Nữ vs SOOP SOOPers Nữ
+https://pzhgifbkllliv.vcdn.cloud/1798043129_hd/1798043129_hd@720p.m3u8
+#EXTINF:-1 group-title="⚽ Bóng rổ - ColaTV" tvg-logo="https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80",⚽ [Giải bóng rổ nam Hàn Quốc] Busan KTF Sonicboom vs Anyang KGC
+https://live.hztx2020.com/live/14462542_e5662fe7bda2c7dc2c3acc17291a824e_autoChange.m3u8?auth_key=1798123656-0-0-97b518db1dfb29b6013026358a9e9f6f
+#EXTINF:-1 group-title="⚽ Bóng rổ - ColaTV" tvg-logo="https://img.cltvap.cc/basketball/team/559cfc139ec9e214e54b4ddae5d1cba7.png!w80",⚽ [Giải bóng rổ nam Trung Quốc] Beijing Konggu vs Qingdao Guoxin Aquatic Products
 https
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png",⚽ Philadelphia 76ers vs Houston Rockets
-https://pzhgifbkllliv.vcdn.cloud/1797929966_hd/1797929966_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png",⚽ Brooklyn Nets vs San Antonio Spurs
-https://pzhgifbkllliv.vcdn.cloud/1797930025_hd/1797930025_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png",⚽ Boston Celtics vs Portland Trail Blazers
-https://pzhgifbkllliv.vcdn.cloud/1797930060_hd/1797930060_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png",⚽ Milwaukee Bucks vs Minnesota Timberwolves
-https://pzhgifbkllliv.vcdn.cloud/1797932189_hd/1797932189_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png",⚽ Memphis Grizzlies vs Toronto Raptors
-https://pzhgifbkllliv.vcdn.cloud/1798043531_hd/1798043531_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",⚽ New Orleans Pelicans vs Oklahoma City Thunder
-https://pzhgifbkllliv.vcdn.cloud/1797932232_hd/1797932232_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png",⚽ Phoenix Suns vs Indiana Pacers
-https://pzhgifbkllliv.vcdn.cloud/1797932257_hd/1797932257_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png",⚽ Sacramento Kings vs Dallas Mavericks
-https://pzhgifbkllliv.vcdn.cloud/1797932280_hd/1797932280_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png",⚽ Los Angeles Lakers vs Denver Nuggets
-https://pzhgifbkllliv.vcdn.cloud/1797932303_hd/1797932303_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png",⚽ Los Angeles Clippers vs Golden State Warriors
-https://pzhgifbkllliv.vcdn.cloud/1797932326_hd/1797932326_hd@720p.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/NGZkODJiZmYyNTktNDFhZQ/MTBjZDlkZjE5ZGYtMDIwOQ.jpg",⚽ [Hiệp hội Bóng rổ Quốc gia] Philadelphia 76ers vs Houston Rockets (BLV BLV Cozy)
-https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.k8v4dh4.app/web/image/NzEwYjJiZjQxOTctM2NmOA/ZGJjMDQwOGFhZjEtOTBlOQ.webp",⚽ [Hiệp hội Bóng rổ Quốc gia] Boston Celtics vs Portland Trail Blazers (BLV BLV TARZAAN)
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZTY1M2Y4MzAxZTItZGRhYw/NTA1MTQ5Y2RlOGMtMmQyYg.jpg",⚽ [Hiệp hội Bóng rổ Quốc gia] New Orleans Pelicans vs Oklahoma City Thunder (BLV BLV ROCKSTAR)
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OWEyYWQ1NDcwZDAtNDRlMg/YTY4NDZhZTY5ZDEtMGJmOQ.jpg",⚽ [Hiệp hội Bóng rổ Quốc gia] Phoenix suns vs Indiana Pacers (BLV BLV 247)
-https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ODc3MDVjYWI0NDItMTMzMw/ZThmZDYxZGMxOGQtNjYwZQ.jpg",⚽ [Hiệp hội Bóng rổ Quốc gia] Sacramento Kings vs Dallas Mavericks (BLV BLV POCARI)
-https://live05.wecile.app/live/19919577.m3u8
+#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/a2ba5e8d224376506856ad5dd34de831.png",⚽ Jeonju KCC Egis vs Wonju Dongbu Promy
+https://pzhgifbkllliv.vcdn.cloud/1798040236_hd/1798040236_hd@720p.m3u8
 #EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/YzlhMTQzNGM2MGUtOTQwYw/NmFmYTczOTNjZGEtZTFkMQ.jpg",⚽ [Giải bóng rổ nam Hàn Quốc] Busan KTF Sonicboom vs Anyang KGC (BLV BLV KHÔNG ĐỘ)
 https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80",⚽ [Giải vô địch Costa Rica] Alajuelense vs Cartagines
-https://live.hztx2020.com/live/14854557_058c254e2404477c996408090e756f16_autoChange.m3u8?auth_key=1798096143-0-0-e6c4c5a0b4b053137b2c4334b8690c02
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZDRhYWQ5ZGYwOWMtYmZkZQ/NWYzNTU0OTNlYmQtZjFiYw.jpg",⚽ [Giải vô địch Costa Rica] Alajuelense vs Cartagines (BLV BLV PEPSI)
-https://live05.wecile.app/live/59444581.m3u8
+#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZTY1M2Y4MzAxZTItZGRhYw/NTA1MTQ5Y2RlOGMtMmQyYg.jpg",⚽ [Giải bóng rổ nam Hàn Quốc] KCC Egis vs Wonju Dongbu Promy (BLV BLV ROCKSTAR)
+https://live05.wecile.app/live/82054853.m3u8
+#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ODc3MDVjYWI0NDItMTMzMw/ZThmZDYxZGMxOGQtNjYwZQ.jpg",⚽ [Giải bóng rổ nam Trung Quốc] Beijing Konggu vs Qingdao Guoxin Aquatic Products (BLV BLV POCARI)
+https://live05.wecile.app/live/19919577.m3u8
+#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OWEyYWQ1NDcwZDAtNDRlMg/YTY4NDZhZTY5ZDEtMGJmOQ.jpg",⚽ [Giải bóng rổ nam Hàn Quốc] LG Sakers vs Incheon (BLV BLV 247)
+https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/NGZkODJiZmYyNTktNDFhZQ/MTBjZDlkZjE5ZGYtMDIwOQ.jpg",⚽ [Giải bóng rổ nam Hàn Quốc] Seoul Knights vs Seoul Samsung Thunders (BLV BLV Cozy)
+https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 group-title="⚽ Bóng rổ - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.k8v4dh4.app/web/image/NzEwYjJiZjQxOTctM2NmOA/ZGJjMDQwOGFhZjEtOTBlOQ.webp",⚽ [Giải bóng rổ nam Trung Quốc] Liaoning Bengang vs Tianjin Pioneers (BLV BLV TARZAAN)
+https://live05.wecile.app/live/56998120.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/1d590fbc66db477bb5cb14304cd00c84.png!w80",⚽ [Cúp Thổ Nhĩ Kỳ] Gaziantep Buyuksehir Belediyesi vs Balikesirspor
+https://live.hztx2020.com/live/14777617_f913eb9a99e0ded629af54df9d2b06a9_autoChange.m3u8?auth_key=1798123656-0-0-ec0dfb097df7eefaf7829adf49705983
+#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/afd11580da1ff691b68dcb564d9d10e5.png!w80",⚽ [Hạng nhất Azerbaijan] Câu lạc bộ thể thao Baku vs Gabriel FC
+https://live1.hztx2020.com/live/14339731_483b279abe8d2e6836936198c34dc40e_autoChange.m3u8?auth_key=1798123656-0-0-046514463909d602203ded60353175fb
+#EXTINF:-1 group-title="⚽ Bóng đá - ColaTV" tvg-logo="https://img.cltvap.cc/football/team/aa6d9f240dd67791dd86ff4de072d846.png!w80",⚽ [Hạng nhất Azerbaijan] Karvan Evlakh vs FC Sabail
+https://live2.hztx2020.com/live/14339732_a1c6e0f12072147f35dd6dd96f0f9f84_autoChange.m3u8?auth_key=1798123656-0-0-4e569a3df1a8f5e8f61b65f56db15c33
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang" tvg-logo="https://images.keovip88.net/images/teams/pattani.png",⚽ Pattani vs Chonburi Shark FC
+https://pzhgifbkllliv.vcdn.cloud/1798040852_hd/1798040852_hd@720p.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.k8v4dh4.app/web/image/YjI0OWZmOWNkZTktNmUwOA/OWVkYzFiMmJmNmYtZDkxYw.jpg",⚽ [Cúp Thổ Nhĩ Kỳ] Gaziantep Buyuksehir Belediyesi vs Balikesirspor (BLV BLV TEPPY)
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZDQzOWUyYmNkNWItM2JkZg/ODgyMjBjMDgzMGEtYzEzZg.jpg",⚽ [Hạng nhất Azerbaijan] Câu lạc bộ thể thao Baku vs Gabriel FC (BLV BLV SAMURAI)
@@ -59,6 +49,8 @@ https://live05.wecile.app/live/14830711.m3u8
 https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/MjAwMmI0MDJhMWUtZjFiNQ/ZDJlMGJhMWRjMGEtYjI2NQ.jpg",⚽ [Giải Ngoại hạng Iraq] CLB Al Talaba vs Erbil (BLV BLV SPRITE)
 https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/NDU2ODM5ZDZhY2QtOTg5Ng/MjU3MDJjNmI3ZDctMDk2Yg.jpg",⚽ [Giải Ngoại hạng Iraq] Karbalaa vs Diala (BLV BLV MOUNTAIN DEW)
+https://live05.wecile.app/live/87547578.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZjcxOTk5ODBiNzgtZmUzOA/MTQxZjc0NjY0MGMtNjc2Yw.jpg",⚽ [UAE League] Al Sharjah vs Al Ain (BLV BLV C2)
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/MzkwNDEyYWVjOTEtZGM4Nw/MzllNDQ3M2FhMDUtMDc5Mg.jpg",⚽ [Cúp Thổ Nhĩ Kỳ] Besiktas JK vs Eskisehirspor (BLV BLV WARRIOR)
@@ -67,24 +59,24 @@ https://live05.wecile.app/live/97885009.m3u8
 https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/Mjk2OGQ3OGU0ZDktYTE1OQ/OTcxNDQ0MjdhMmItNzllNQ.jpg",⚽ [Giải Bóng đá vô địch Quốc gia Albania] CLB Teuta vs Egnatia (BLV BLV STING)
 https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZDRhYWQ5ZGYwOWMtYmZkZQ/NWYzNTU0OTNlYmQtZjFiYw.jpg",⚽ [Cúp Ông lão Hong Kong] Wofoo Tai Po vs Eastern AA (BLV BLV PEPSI)
+https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/OGZhNGQ0MzRjZWEtOWUyYg/ZjY1YTRiMmY3NDMtZDI3NA.jpg",⚽ [Giải Ngoại hạng Iraq] Al Zawraa vs Al Karma (BLV BLV BÍ ĐAO)
 https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/NDU2ODM5ZDZhY2QtOTg5Ng/MjU3MDJjNmI3ZDctMDk2Yg.jpg",⚽ [Giải Ngoại hạng Bahrain] Al-Ittifaq vs FC A'Ali (BLV BLV MOUNTAIN DEW)
-https://live05.wecile.app/live/87547578.m3u8
 #EXTINF:-1 group-title="⚽ Bóng đá - GaVang24h" tvg-logo="https://d3j9d91vxmbmsx.cloudfront.net/web/image/YTMxY2ZmY2JhYzAtZjFjZQ/NTA1ZDM4ZTc3M2EtYWFiYQ.jpg",⚽ [Giải Ngoại hạng Bahrain] Manama Club vs Al Najma (BLV BLV RỒNG ĐỎ)
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhgpryk0j/image/small",⚽ Venados FC Yucatán vs Club America lúc 08:00 ngày 24/12/2026
-https://live1.zelvarmediatransit.com/live/channel30.flv?wsSecret=e8c9bef3f1530761dfbc2cc10ac229f2&wsABSTime=1798125003
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whneryox8/image/small",⚽ LD Alajuelense vs Cartagines Deportiva lúc 09:00 ngày 24/12/2026
-https://live1.zelvarmediatransit.com/live/channel38.flv?wsSecret=e8fc3fd277112835653f237a66f9bdbb&wsABSTime=1798125005
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh33omd7o/image/small",⚽ Nữ Chongqing U18 vs Nữ Shaanxi U18 lúc 09:00 ngày 24/12/2026
-https://live1.zelvarmediatransit.com/live/channel39.flv?wsSecret=6c539e19550d75d634293b3ef7311704&wsABSTime=1798125007
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeh4ndr510/image/small",⚽ Maharashtra Oranje FC vs Bank of Baroda lúc 11:30 ngày 24/12/2026
-https://live1.zelvarmediatransit.com/live/channel31.flv?wsSecret=0159eae69f18835d3f1427a9567478cb&wsABSTime=1798125010
-#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small",⚽ Borneo FC Samarinda vs Arema FC lúc 15:30 ngày 24/12/2026
-https://live1080.nyxelledgepipeline.com/live/channel5.flv
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyhn3yr1ge/image/small",⚽ Elite Kings FC vs Yangon City lúc 16:30 ngày 24/12/2026
+https://live1.zelvarmediatransit.com/live/channel26.flv?wsSecret=950857c9d0719a3f1d70166e9cb94264&wsABSTime=1798152754
 #EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h11q0j6l/image/small",⚽ Gaziantep Futbol Kulübü vs Balikesirspor lúc 17:00 ngày 24/12/2026
 https://live1080.nyxelledgepipeline.com/live/channel19.flv
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghgzwr6od/image/small",⚽ Karvan Evlakh vs Sabail FC lúc 17:00 ngày 24/12/2026
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=82bc3e4a79a6375f8c64f44cca08b581&wsABSTime=1798152758
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghgzwr6od/image/small",⚽ Baku Sporting FK vs Cebrayil lúc 17:00 ngày 24/12/2026
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=b396e32ad3d5fed3bbea678fc96a7229&wsABSTime=1798152760
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphw1zr8k0/image/small",⚽ Kasetsart FC U21 vs Prachuap U21 lúc 17:00 ngày 24/12/2026
+https://live1.zelvarmediatransit.com/live/channel28.flv?wsSecret=8c29fefd9edc1aa7eca6cd7631d39d86&wsABSTime=1798152762
+#EXTINF:-1 group-title="⚽ Bóng đá - Xoilac" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh2xpqvy9/image/small",⚽ Pattani vs Chonburi FC lúc 18:00 ngày 24/12/2026
+https://live1080.nyxelledgepipeline.com/live/channel15.flv
 #EXTINF:-1 group-title="📺 Campuchia" tvg-logo="https://1.bp.blogspot.com/-eaJhNFbzINk/XlhGheWJpgI/AAAAAAAAJ8M/k3fnwM6DPfso2q3pF8yzQWvg8ZScKF2dQCLcBGAsYHQ/s1600/HMHD.png",📺 Ramsey HangMeas Melody UHD
 http://abclive.malisresidences.com:1935/hmmel/_definst_/smil:hmmel.smil/playlist.m3u8
 #EXTINF:-1 group-title="📺 Fifa world cup 2026" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260613/2026061323/TsjjtHjSSt-Logo-BLCX_3_11zon.webp",📺 Bình Luận Cảm xúc
@@ -851,252 +843,48 @@ https://sgclient.duckdns.org/source/tv360.m3u8?id=49
 https://sgclient.duckdns.org/source/tv360.m3u8?id=80
 #EXTINF:-1 group-title="📺 Địa phương" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823593760/3a9a9e608e8d_640_360.png",📺 ĐTV HD - Báo Điện Biên Phủ
 https://sgclient.duckdns.org/source/tv360.m3u8?id=52
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Thám Tử Lừng Danh Conan: Quả Bom Chọc Trời" tvg-logo="https://phimimg.com/uploads/movies/20260801/tham-tu-lung-danh-conan-qua-bom-choc-troi-poster.webp",🎬 Thám Tử Lừng Danh Conan: Quả Bom Chọc Trời - Full (Lồng Tiếng)
-https://v7.kkphimplayer261206.com/20260801/eE3lhysd/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Tân Phong Thần: Na Tra Trùng Sinh" tvg-logo="https://phimimg.com/upload/vod/20230913-1/f683c42e707c9d7842d8240a53d94cd7.jpg",🎬 Tân Phong Thần: Na Tra Trùng Sinh - Full (Lồng Tiếng)
-https://s4.phim1280.tv/20250223/ndSdIHiX/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 1 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/7zjriMUH/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 2 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/U4BkDWE2/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 3 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/kXlVQTFJ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 4 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/kMICxHMS/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 5 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/NMUewXBl/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 6 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/KBUXgQot/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 7 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/8od1FWOH/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 8 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/ncfnFJUm/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 9 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/zrCvctMf/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 10 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/eTZ98PLR/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 11 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260222/ub6zjQzr/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 12 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260306/ImVQGgZI/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 13 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260306/4ZMST4tx/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Kiếm Lai (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20251226-1/08023551b828aed0a2ec631575945f5d.jpg",🎬 Kiếm Lai (Phần 2) - Tập 14 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20260312/x5S3Nzk1/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Lồng Tiếng - Shin - Cậu Bé Bút Chì 17: Gầm! Vương Quốc Hoang Dã Kasukabe" tvg-logo="https://phimimg.com/uploads/movies/20260818/shin-cau-be-but-chi-17-gam-vuong-quoc-hoang-da-kasukabe-poster.webp",🎬 Shin - Cậu Bé Bút Chì 17: Gầm! Vương Quốc Hoang Dã Kasukabe - Full (Lồng Tiếng)
+https://v7.kkphimplayer261206.com/20260817/zqKMSnzU/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Hùng Sư Thiếu Niên / Cậu Bé Sư Tử" tvg-logo="https://phimimg.com/upload/vod/20231101-1/40439525b0883c1900cb7e0c6281ca91.jpg",🎬 Hùng Sư Thiếu Niên / Cậu Bé Sư Tử - Full (Thuyết Minh)
+https://v7.kkphimplayer261206.com/20260822/oFSXj4KG/index.m3u8
 #EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Minions & Quái Vật" tvg-logo="https://phimimg.com/uploads/movies/20260811/minions-quai-vat-poster.webp",🎬 Minions & Quái Vật - Full (Thuyết Minh)
 https://v7.kkphimplayer261206.com/20260814/Rf9VE4Qp/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 01 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250811/pB2azaDR/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 02 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250811/vhyj1TrJ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 03 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250811/gvREGNiP/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 04 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250811/edko5lqa/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 05 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250811/liZSvizs/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 06 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250811/NzBzEwAO/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 07 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250815/UZQRajJ6/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 08 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250817/8eMpXWyC/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 09 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250822/gTXmQ8lx/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 10 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250824/0WGh7ONw/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 11 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250829/cpg3VILK/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 12 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250902/nRE3r103/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 13 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250905/JtQ9dMcS/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 14 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250907/6riQzX0e/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 15 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250911/v0bvd32M/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 16 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250915/hzWFCzNQ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 17 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250920/sdLfFHg7/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Phiêu Miểu Kiếm Tiên Truyện" tvg-logo="https://phimimg.com/upload/vod/20250811-1/8d69b8d19589c20002a676d17e5cc071.jpg",🎬 Phiêu Miểu Kiếm Tiên Truyện - Tập 18 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250922/aQTIYUtw/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 01 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250626/lxm11RsA/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 02 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250626/FIY3yHdt/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 03 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250626/QfmNaiWm/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 04 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250626/DExdyQMo/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 05 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250626/iwECwsYw/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 06 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250626/qGqp4ol9/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 07 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250626/7Qgt8HJu/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 08 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250702/SewGjt5H/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 09 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250713/XpWY0d0b/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 10 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250717/1lSHX18z/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 11 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250723/gIJ7KPMm/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 12 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250803/LZezMp3F/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 13 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250807/KJXdgBvz/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 14 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250815/OJdDUVbV/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 15 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250822/HWfWXk0t/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 16 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250827/1qjPN62T/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 17 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250905/SDrD2l7D/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 18 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250911/z3pF9SzF/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Quân Hữu Vân (Phần 2)" tvg-logo="https://phimimg.com/upload/vod/20250626-1/6806b2c7e01a09b0cd57691fb6aee5ae.jpg",🎬 Quân Hữu Vân (Phần 2) - Tập 19 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250918/qDJzVPv9/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 01 (Thuyết Minh)
-https://s4.phim1280.tv/20250301/b9URaQuy/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 02 (Thuyết Minh)
-https://s4.phim1280.tv/20250301/WC9hCuqx/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 03 (Thuyết Minh)
-https://s4.phim1280.tv/20250301/ZEiiJeog/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 04 (Thuyết Minh)
-https://s4.phim1280.tv/20250301/hJaGqttX/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 05 (Thuyết Minh)
-https://s4.phim1280.tv/20250301/pTEuxLKS/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 06 (Thuyết Minh)
-https://s5.phim1280.tv/20250307/h5f3Pij5/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 07 (Thuyết Minh)
-https://s5.phim1280.tv/20250307/6s8vfeAc/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 08 (Thuyết Minh)
-https://s5.phim1280.tv/20250307/EmPeTjpl/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 09 (Thuyết Minh)
-https://s5.phim1280.tv/20250326/GwMTxR9Y/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 10 (Thuyết Minh)
-https://s5.phim1280.tv/20250326/Fvigm22r/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 11 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250528/8pDDIIqI/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 12 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250528/7ZfDtCNJ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 13 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250528/P4V5hzCK/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 14 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250604/GF39zESP/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 15 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250611/ACCSQEGK/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 16 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250618/jgh4uqy8/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 17 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250627/E1kp4jpI/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 18 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250630/rQYcAIx8/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 19 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250713/WOYiPjs4/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tinh Thần Biến (Phần 6)" tvg-logo="https://phimimg.com/upload/vod/20250224-1/bbc943b61e298d81026844e864256f49.jpg",🎬 Tinh Thần Biến (Phần 6) - Tập 20 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250715/9LXVHJ0h/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 01 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/0T6WZmqM/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 02 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/TQyn5GLf/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 03 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/zm23o66w/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 04 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/xnXxapmF/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 05 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/FZnWGexF/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 06 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/vx17wUba/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 07 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/8npyu3IP/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 08 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/tlpC3NPp/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 09 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/lKkiCtHO/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 10 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/mOMXSDaV/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 11 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/feXGQXA7/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 12 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/o2YXMWdQ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 13 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/b97J9Pdo/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 14 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/Ng3wfC3j/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 15 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/T0bbKBan/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 16 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/uWe0pS35/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 17 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/HBWlbqcJ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 18 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/SsJISEJH/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 19 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/iFmOt7eM/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 20 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/x3VUw9oQ/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 21 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/N0lL3z5s/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 22 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/ijDEYwTz/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 23 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/jH9RGKeE/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 24 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/Zui1ZNxY/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 25 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/s29eqT3R/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 26 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/aWDGmq8U/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 27 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/LQPEI0px/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 28 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/e6iIt6yl/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 29 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/6wWl9ZBS/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 30 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/zawrPbi4/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 31 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/arfqU1lC/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 32 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/zUrhn1Fa/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 33 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/3DCRyNW2/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 34 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/U1xOvgc7/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 35 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/IuIxatBq/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 36 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/95NkEB0e/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 37 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/fEV7qy2l/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 38 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/1H3xIqma/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 39 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/RoHFj1wh/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 40 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/hfaUqWU5/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 41 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/ZDprHYpx/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 42 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/sdDpvlSE/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 43 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/rpHACDTi/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 44 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/3HCx92x0/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 45 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/zRkkqAiR/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 46 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/bvxXezQM/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 47 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/qbojDvVY/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 48 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/KhfUNlxe/index.m3u8
-#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Trường Ca Hành" tvg-logo="https://phimimg.com/upload/vod/20250609-1/37f1a5aaa4158b72830a7f6e11777df0.jpg",🎬 Trường Ca Hành - Tập 49 (Thuyết Minh)
-https://s6.kkphimplayer6.com/20250609/GJfc96XG/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 01 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/HIyiKwVp/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 02 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/KE46zYOf/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 03 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/JbSP9XrP/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 04 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/NqNDhgx6/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 05 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/fjBZkLwi/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 06 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/0Wr77D23/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 07 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/aQlkw0ba/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 08 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/Vhx2j1XJ/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 09 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/HtIGBkC9/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 10 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/1aUZeioy/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 11 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/BU6wrAzx/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Tây Hành Kỷ (Phần 4)" tvg-logo="https://phimimg.com/upload/vod/20240608-1/e80565c3c5a57b7c6a9ba56716797409.jpg",🎬 Tây Hành Kỷ (Phần 4) - Tập 12 (Thuyết Minh)
+https://s3.phim1280.tv/20240611/0rvJYBKx/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Võ Hồn Đại Lục" tvg-logo="https://phimimg.com/upload/vod/20250924-1/595bca41232c867b6a112857b97bb961.jpg",🎬 Võ Hồn Đại Lục - Tập 01 (Thuyết Minh)
+https://s6.kkphimplayer6.com/20250924/Bwhg7Im6/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Võ Hồn Đại Lục" tvg-logo="https://phimimg.com/upload/vod/20250924-1/595bca41232c867b6a112857b97bb961.jpg",🎬 Võ Hồn Đại Lục - Tập 02 (Thuyết Minh)
+https://s6.kkphimplayer6.com/20250924/HoCHdO4p/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Võ Hồn Đại Lục" tvg-logo="https://phimimg.com/upload/vod/20250924-1/595bca41232c867b6a112857b97bb961.jpg",🎬 Võ Hồn Đại Lục - Tập 03 (Thuyết Minh)
+https://s6.kkphimplayer6.com/20250924/8ExE7pst/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Võ Hồn Đại Lục" tvg-logo="https://phimimg.com/upload/vod/20250924-1/595bca41232c867b6a112857b97bb961.jpg",🎬 Võ Hồn Đại Lục - Tập 04 (Thuyết Minh)
+https://s6.kkphimplayer6.com/20250924/W0QhaPNX/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Võ Hồn Đại Lục" tvg-logo="https://phimimg.com/upload/vod/20250924-1/595bca41232c867b6a112857b97bb961.jpg",🎬 Võ Hồn Đại Lục - Tập 05 (Thuyết Minh)
+https://s6.kkphimplayer6.com/20250924/WrKRPlwx/index.m3u8
+#EXTINF:-1 group-title="🎬 HH3D Thuyết Minh - Võ Hồn Đại Lục" tvg-logo="https://phimimg.com/upload/vod/20250924-1/595bca41232c867b6a112857b97bb961.jpg",🎬 Võ Hồn Đại Lục - Tập 06 (Thuyết Minh)
+https://s6.kkphimplayer6.com/20250924/gSh5rafL/index.m3u8
 #EXTINF:-1 group-title="🎬 Phim Bộ Mới Nhất (Thuyết Minh)" tvg-logo="https://phimimg.com/uploads/movies/20261121/cong-su-hoan-hao-phan-2-thumb.webp",🎬 Cộng Sự Hoàn Hảo (Phần 2) (Tập 10) [Thuyết Minh]
 https://a.kvp1202.com/20261223/vrTJNkoF/index.m3u8
 #EXTINF:-1 group-title="🎬 Phim Bộ Mới Nhất (Thuyết Minh)" tvg-logo="https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-thumb.webp",🎬 Ngọc Nữ Báo Thù (Tập 15) [Thuyết Minh]
